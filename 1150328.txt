@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陳威甫建築師事務所｜校園設計專門</title>
+<style>
+body{margin:0;font-family:"Comic Sans MS",cursive;background:#fffaf0;color:#333;}
+header{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(#fffaf0,#e3f2fd);position:relative;overflow:hidden;}
+h1{font-size:54px;transform:rotate(-2deg);} 
+p{font-size:18px;max-width:720px;}
+section{padding:70px 20px;max-width:1100px;margin:auto;}
+.title{font-size:30px;margin-bottom:20px;transform:rotate(-1deg);border-bottom:4px dashed #333;display:inline-block;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;}
+.card{background:#fff;padding:20px;border-radius:20px;border:3px solid #333;box-shadow:6px 6px 0 #aaa;text-align:center;transform:rotate(1deg);} 
+.card:nth-child(even){transform:rotate(-1deg);} 
+.project{background:#fff;border:3px dashed #333;border-radius:20px;padding:10px;box-shadow:5px 5px 0 #aaa;}
+.project img{width:100%;border-radius:12px;}
+.badge{display:inline-block;background:#ffeb3b;border:2px solid #333;border-radius:12px;padding:4px 10px;margin-top:8px;font-size:14px;}
+.btn{margin-top:20px;padding:12px 24px;border:none;border-radius:20px;background:#ffcc00;cursor:pointer;font-size:16px;box-shadow:3px 3px 0 #999;}
+footer{text-align:center;padding:20px;font-size:14px;color:#777;}
+/* doodles */
+.cloud{position:absolute;top:10%;left:10%;width:120px;height:60px;background:#fff;border-radius:50px;border:3px solid #333;}
+.sun{position:absolute;top:15%;right:10%;width:80px;height:80px;background:#ffd54f;border-radius:50%;border:3px solid #333;}
+.school{position:absolute;bottom:5%;left:10%;width:120px;height:80px;background:#fff;border:3px solid #333;border-radius:10px;}
+.school:before{content:"";position:absolute;top:-30px;left:30px;width:60px;height:30px;background:#ff8a65;border:3px solid #333;border-bottom:none;}
+.line{width:100%;height:3px;background:#333;margin:30px 0;border-style:dashed;}
+</style>
+</head>
+<body>
+
+<header>
+<div class="cloud"></div>
+<div class="sun"></div>
+<div class="school"></div>
+<h1>🎨 校園設計專門
+<br>陳威甫建築師事務所</h1>
+<p>我們設計的不是建築，而是孩子每天成長的學習場景與記憶空間。</p>
+<button class="btn">✉️ 聯絡我們</button>
+</header>
+
+<section>
+<div class="title">🏫 設計理念</div>
+<p>
+以「孩子視角」重新思考校園空間，讓走廊可以探索、操場可以學習、角落可以發現。
+建築不只是容器，而是教育的一部分。
+</p>
+<div class="line"></div>
+<p>
+✔ 空間即教材
+<br>✔ 動線即遊戲
+<br>✔ 校園即生活場景
+</p>
+</section>
+
+<section>
+<div class="title">🖍️ 專業服務</div>
+<div class="grid">
+<div class="card">🏫 校園整體規劃<br><span class="badge">核心專長</span></div>
+<div class="card">🏗️ 教學建築設計</div>
+<div class="card">🌳 校園景觀與遊戲空間</div>
+<div class="card">🔍 工程監造</div>
+<div class="card">📐 空間再造（老校更新）</div>
+<div class="card">🧠 教育空間策略規劃</div>
+</div>
+</section>
+
+<section>
+<div class="title">🎈 校園作品</div>
+<div class="grid">
+<div class="project">
+<i<div class="project">
+  <img src="project1.jpg">
+
+  <p><b>南興國小校園入口與學習軸線重構計畫</b></p>
+<p class="badge">設計概念：入口即學習起點</p>
+  <p>
+  本案以「校園入口即第一個學習場景」為核心，
+  重新整合校門、警衛室與教學區之間的空間關係，
+  建立清晰且具引導性的進出動線。
+  </p>
+
+  <p>
+  透過入口廣場與中軸步道設計，串聯教學空間與戶外環境，
+  讓學生在進入校園的過程中，即開始與空間互動與學習。
+  </p>
+
+  <p>
+  建築語彙採用簡潔量體結合在地材料，
+  在現代性與親和力之間取得平衡，
+  形塑具辨識度且適合學習的校園入口意象。
+</div>
+<div class="project">
+<img src="project2.jpg">
+<p><b>○○國中教學大樓新建</b></p>
+<p>導入自然採光與開放式走廊，創造友善學習環境。</p>
+</div>
+<div class="project">
+<img src="project3.jpg">
+<p><b>○○校園景觀再造</b></p>
+<p>將綠地轉化為可學習、可遊玩的多功能場域。</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="title">📊 為什麼選擇我們</div>
+<div class="grid">
+<div class="card">🎯 專注校園類型案件</div>
+<div class="card">📚 理解教育空間需求</div>
+<div class="card">🧩 空間與教學整合能力</div>
+<div class="card">🌱 重視孩子使用體驗</div>
+</div>
+</section>
+
+<section>
+<div class="title">📞 聯絡我們</div>
+<p>Email：your@email.com</p>
+<p>電話：0900-000-000</p>
+<p>歡迎學校、政府單位洽詢合作</p>
+</section>
+
+<footer>
+© 2026 陳威甫建築師事務所｜校園設計專門 ✨
+</footer>
+
+</body>
+</html>
